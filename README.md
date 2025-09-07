@@ -354,9 +354,3 @@ class OrderProcessing {
 
 * High-level depends on abstraction, not implementation ✔️
 
----
-
-```
-
-Do you want me to also generate this as a **ready-to-download `.md` file**?
-```
